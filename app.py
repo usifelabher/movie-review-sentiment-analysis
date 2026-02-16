@@ -2,6 +2,7 @@ import streamlit as st
 import pickle
 import re
 import nltk
+nltk.download('punkt_tab')
 from nltk.corpus import stopwords
 from nltk.tokenize import word_tokenize
 
